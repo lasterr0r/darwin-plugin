@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "name": "darwin",
+  "description": "Evolutionary Application Framework Scaffolder. Use /darwin:init to bootstrap a new self-evolving app.",
+  "version": "0.1.0"
+}
